@@ -258,6 +258,7 @@ execute_process(
             ${Rust_CARGO_EXECUTABLE} install
             ${CRATE_OF_MDBOOK}
             ${CRATE_OF_MDBOOK_I18N_HELPERS}
+            --locked
     ECHO_OUTPUT_VARIABLE
     ECHO_ERROR_VARIABLE
     RESULT_VARIABLE RES_VAR
