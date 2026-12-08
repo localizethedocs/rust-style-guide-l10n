@@ -37,9 +37,9 @@
     "branch" : "main",
     "commit" : 
     {
-      "date" : "2026-12-02 01:53:20 +0000",
-      "hash" : "4f6ba1ee894fa76f5c6c7e3c690fd0b62b82936e",
-      "title" : "Auto merge of #166897 - JonathanBrouwer:rollup-fwnG5XT, r=JonathanBrouwer"
+      "date" : "2026-12-08 14:55:19 +0000",
+      "hash" : "9bf4d4d3d630807476ab9ee7f8716c866a50e8c6",
+      "title" : "Auto merge of #167251 - jieyouxu:subtree-push-20261208, r=ytmimi"
     }
   },
   "type" : "branch",
