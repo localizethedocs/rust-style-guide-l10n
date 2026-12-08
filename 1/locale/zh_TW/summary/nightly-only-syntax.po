@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: The Rust Style Guide\n"
-"POT-Creation-Date: 2026-05-01T17:58:38Z\n"
+"POT-Creation-Date: 2026-12-02T05:33:26Z\n"
 "PO-Revision-Date: \n"
 "Last-Translator: \n"
 "Language-Team: \n"
