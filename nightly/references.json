@@ -37,9 +37,9 @@
     "branch" : "main",
     "commit" : 
     {
-      "date" : "2026-12-02 01:53:20 +0000",
-      "hash" : "4f6ba1ee894fa76f5c6c7e3c690fd0b62b82936e",
-      "title" : "Auto merge of #166897 - JonathanBrouwer:rollup-fwnG5XT, r=JonathanBrouwer"
+      "date" : "2026-12-22 09:00:39 +0000",
+      "hash" : "df51ae0817a8e07181fc6314bd92d6d50b07ac6d",
+      "title" : "Auto merge of #167038 - ZuseZ4:balance-cgus, r=saethlin"
     }
   },
   "type" : "branch",
