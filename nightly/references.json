@@ -37,9 +37,9 @@
     "branch" : "main",
     "commit" : 
     {
-      "date" : "2026-12-02 01:53:20 +0000",
-      "hash" : "4f6ba1ee894fa76f5c6c7e3c690fd0b62b82936e",
-      "title" : "Auto merge of #166897 - JonathanBrouwer:rollup-fwnG5XT, r=JonathanBrouwer"
+      "date" : "2026-12-29 10:42:27 +0000",
+      "hash" : "2240167be8803e820be954dd77ea5e21c407fc85",
+      "title" : "Auto merge of #168172 - estebank:type-param-context, r=panstromek"
     }
   },
   "type" : "branch",
